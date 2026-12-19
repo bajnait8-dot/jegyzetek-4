@@ -1,6 +1,1 @@
-Ez egy **személyes jegyzet**, amely csak a könnyű hozzáférés érdekében érhető el publikusan.
-Mivel a jegyzet **saját felhasználásra készül**, sok helyen hiányos, hibás. Helyenként üres oldalakat tartalmaz.
-
-Ha mégis ráleltél és hasznosnak találod, én örülök, de ne kizárólag ezt a forrást használd felkészüléshez, **ne is idézd sehol!**
-
-*A tartalom helyességéért, teljességéért tehát felelősséget nem vállalok!*
+💕Személyes jegyzet már nem hibás mivel én mint Lilian Hercegnő helyre hoztam mostantol a 4 szektor vissza tèrt az eredeti gazdájához hozzám mint Lilian Hercegnőhöz mivel én vagyok Serleg Mihály lánya és egybe fekete hold családja is.Idegen hozzá férés automatikusan meg tagadva egyedül én férek hozzá mint Lilian Hercegnő
